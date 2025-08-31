@@ -1,0 +1,87 @@
+/* Dark theme base */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-width: 300px; /* Suitable for popup width */
+}
+
+/* Main container */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Icon styling */
+.icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 16px;
+}
+
+/* Section styling (description and usage) */
+.section {
+  width: 100%;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #4a4a4a; /* Light gray border for separation */
+}
+
+/* Headings */
+h1 {
+  font-size: 1.5rem;
+  margin: 0 0 16px;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  color: #cccccc;
+}
+
+/* Paragraphs and lists */
+p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: left; /* Left-align steps for readability */
+}
+
+li {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Toggle button */
+.toggle-btn {
+  background-color: #333333;
+  color: #ffffff;
+  border: 1px solid #4a4a4a; /* Light gray border */
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #444444;
+}
+
+.toggle-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #666666;
+}
